@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kingdom of Samistan</title>
+<style>
+  :root{
+    --navy:#152238;
+    --gold:#74ACDF;
+    --crimson: #74ACDF;
+    --cream:#f4efe3;
+    --ink:#1a1a1a;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height:1.6;
+  }
+  header{
+    background:var(--navy);
+    color:var(--cream);
+    text-align:center;
+    padding:4rem 1.5rem 3rem;
+  }
+  .flag{
+    width:150px;
+    height:90px;
+    object-fit:cover;
+    margin:0 auto 1.5rem;
+    border:1px solid rgba(244,239,227,0.4);
+    display:block;
+  }
+  header h1{
+    font-size:2.2rem;
+    letter-spacing:0.04em;
+    font-weight:400;
+  }
+  header p.motto{
+    font-style:italic;
+    color:var(--gold);
+    margin-top:0.6rem;
+    font-size:1rem;
+    letter-spacing:0.03em;
+  }
+  nav{
+    background:var(--ink);
+    text-align:center;
+    padding:0.75rem;
+    font-family: Arial, sans-serif;
+    font-size:0.85rem;
+    letter-spacing:0.08em;
+  }
+  nav a{
+    color:var(--cream);
+    text-decoration:none;
+    margin:0 1rem;
+    text-transform:uppercase;
+  }
+  nav a:hover, nav a:focus{
+    color:var(--gold);
+  }
+  main{
+    max-width:680px;
+    margin:0 auto;
+    padding:3rem 1.5rem;
+  }
+  section{
+    margin-bottom:3rem;
+  }
+  h2{
+    font-weight:400;
+    color:var(--navy);
+    border-bottom:2px solid var(--gold);
+    padding-bottom:0.4rem;
+    margin-bottom:1rem;
+    font-size:1.4rem;
+  }
+  .stat-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:1rem;
+    font-family:Arial, sans-serif;
+    font-size:0.9rem;
+  }
+  .stat-grid div{
+    background:#fff;
+    border-left:3px solid var(--crimson);
+    padding:0.75rem 1rem;
+  }
+  .stat-grid strong{
+    display:block;
+    color:var(--navy);
+    font-family:Georgia, serif;
+    font-size:1.1rem;
+  }
+  footer{
+    text-align:center;
+    padding:2rem 1rem;
+    font-family:Arial, sans-serif;
+    font-size:0.75rem;
+    color:#666;
+  }
+  @media (max-width:480px){
+    .stat-grid{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img class="flag" src="flag.png" alt="Flag of Samistan">
+  <h1>Kingdom of Samistan</h1>
+  <p class="motto">"In Freedom We Trust"</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#governance">Governance</a>
+  <a href="#facts">Facts</a>
+  <a href="#citizenship">Citizenship</a>
+</nav>
+
+<main>
+  <section id="about">
+    <h2>About Samistan</h2>
+    <p>The Kingdom of Samistan is a placeholder micronation founded on July 17th 2026 with the aim of showing that freedom is a human right. Based in England, we're only 900cm² in size.</p>
+  </section>
+
+  <section id="governance">
+    <h2>Governance</h2>
+    <p>Samistan is an absolute monarchy. The current monarch is King Sam I, who was inaugurated on July 17th 2026. While having overall authority, the monarch works with his government to ensure the smooth functioning of the nation.<br><br>There is a constitution that all visitors and citizens must follow. You can read it on <a href="https://learn.samistan.org/index.php?title=Constitution_of_Samistan" target="_blank">Learn Samistan</a>.</p>
+  </section>
+
+  <section id="facts">
+    <h2>Facts &amp; Figures</h2>
+    <div class="stat-grid">
+      <div><strong>1</strong>Population</div>
+      <div><strong>900 cm²</strong>Territory</div>
+      <div><strong>Pigeon</strong>National Animal</div>
+      <div><strong>Greyfloor</strong>Capital</div>
+    </div>
+  </section>
+
+  <section id="citizenship">
+    <h2>Citizenship</h2>
+    <p>Interested in becoming a citizen of Samistan? Citizenship is open to placeholder applicants who agree to the placeholder charter and placeholder code of conduct. Reach out via the placeholder contact below to begin the placeholder application process.</p>
+  </section>
+</main>
+</body>
+</html>
